@@ -1,6 +1,6 @@
 # KageOS app catalogue
 
-Apps that [KageOS](https://github.com/KortzLab/kageos) installs with one
+Apps that [KageOS](https://github.com/kirawth/kageos) installs with one
 click. Each app is a plain Docker Compose file in `apps/<id>/compose.yaml`
 and an entry in `catalogue.json`.
 
